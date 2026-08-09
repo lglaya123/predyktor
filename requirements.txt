@@ -1,0 +1,14 @@
+pandas==2.1.4
+numpy<2.0.0
+pycaret==3.3.2
+scikit-learn==1.4.2
+pandera==0.18.0
+multimethod>=1.10,<2.0.0
+openai==1.47.0
+langfuse==2.60.10
+httpx==0.27.2
+pydantic==2.13.4
+python-dotenv==1.2.2
+streamlit==1.59.2
+plotly==5.22.0
+matplotlib==3.7.5

@@ -1,0 +1,16 @@
+# Zmienne środowiskowe i klucze API (KLUCZOWE SEKCJE)
+.env
+
+# Pamięć podręczna Pythona i notebooków
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Środowiska wirtualne i tajne konfiguracje
+.venv/
+venv/
+.streamlit/secrets.toml
+
+# Pliki systemowe
+.DS_Store
